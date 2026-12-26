@@ -190,7 +190,7 @@ Code0 was used to prepare a structured implementation plan for the authenticatio
 After approving the authentication plan, the User model task was started through Code0. This was the first task in the planned authentication workflow. The task progress was reviewed, and the remaining authentication tasks were identified. This helped establish the next steps for authentication development. No completed authentication implementation was attributed to Code0 at this stage.
 
 
-## Screenshots and Demonstration
+## Screenshots 
 
 Application screenshots will be added here.
 
